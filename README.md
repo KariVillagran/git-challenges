@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Interactive multi-branch Git challenges designed by **Ana Villagrán Ibarra** for university students. Kept public and archived as a learning reference.
+
+---
+
 # git-challenges
 
 Este repositorio es un repositorio de desafios a resolver. Cada rama contiene un caso diferente al que te deberas enfrentar.
